@@ -1,0 +1,22 @@
+.grid {
+    display: grid;
+    gap: var(--size-xs);
+
+    @include md {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    &--3 {
+        @include xxl {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    &--4 {
+        @include xxxl {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+
+}
