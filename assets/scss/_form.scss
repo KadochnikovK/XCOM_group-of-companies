@@ -48,15 +48,15 @@
                 padding-right: var(--size-md);
             }
 
-            &::after {
-                content: "✕";
-                position: absolute;
-                right: var(--size-xs);
-                bottom: var(--size-xs);
-                color: var(--color-red);
-                font-size: var(--size-sm);
-                font-weight: 600;
-            }
+            // &::after {
+            //     content: "✕";
+            //     position: absolute;
+            //     right: var(--size-xs);
+            //     bottom: var(--size-xs);
+            //     color: var(--color-red);
+            //     font-size: var(--size-sm);
+            //     font-weight: 600;
+            // }
         }
 
         &--focused {
@@ -104,7 +104,7 @@
         top: 50%;
         transform: translateY(-50%);
         font-size: var(--size-sm);
-        color: var(--color-second);
+        color: var(--color-dark);
         font-family: "Second", sans-serif;
     }
 
@@ -162,6 +162,6 @@
     position: absolute;
     top: 100%;
     color: var(--color-red);
-    font-size: var(--size-xxs);
+    font-size: var(--size-xxxs);
     // margin-top: var(--size-xxs);
 }

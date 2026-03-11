@@ -10,12 +10,13 @@
     right: 0;
     z-index: 10;
     color: var(--color-dark);
+    transition: .3s;
 
     &__window {
         padding: var(--size-xl) var(--size-lg);
         background-color: var(--color-bright);
         border-radius: var(--size-lg);
-        max-width: 550px;
+        max-width: 750px;
         position: relative;
         margin: var(--size-lg);
         opacity: 0;
